@@ -1,4 +1,8 @@
-# Pullio for Windows
+<p align="center">
+  <img src="icon.png" alt="Pullio logo" width="112" />
+</p>
+
+<h1 align="center">Pullio for Windows</h1>
 
 A free Windows app for saving publicly accessible media you own or have permission to download.
 
