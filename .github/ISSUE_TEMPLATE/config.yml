@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Installation and troubleshooting
+    url: https://github.com/arham-rumi/pullio-windows-releases/blob/master/SUPPORT.md
+    about:
+      Read setup, download, audio and update troubleshooting before reporting an issue.

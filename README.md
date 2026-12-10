@@ -4,51 +4,66 @@
 
 <h1 align="center">Pullio for Windows</h1>
 
-A free Windows app for saving publicly accessible media you own or have permission to download.
+A free Windows app for saving publicly accessible media you own or have permission to
+download.
 
-**[Download the latest release](https://github.com/arham-rumi/pullio-windows-releases/releases/latest)** · [Website](https://pullio.arhamrumi.com/) · [Telegram updates](https://t.me/join_pullio)
+**[Download the latest release](https://github.com/arham-rumi/pullio-windows-releases/releases/latest)**
+· [Website](https://pullio.arhamrumi.com/) · [Telegram updates](https://t.me/join_pullio)
 
-## Download and install
+## Download and get started
 
-1. Open the latest release above.
-2. Download **Pullio-Setup-<version>.exe**.
-3. Run the installer and launch Pullio.
+1. Open the latest release and download **Pullio-Setup-<version>.exe** from Assets.
+2. Run the installer and launch Pullio. Python and separate media tools are not required.
+3. Paste a public media link, select **Pull**, then **Download** or **Download all**.
 
-Requires **64-bit Windows 10 or later** and an internet connection. Python and separate media tools are not required.
+Requires **64-bit Windows 10 or later** and an internet connection. The installer is
+unsigned; Windows may display a download or launch warning.
 
-The installer is currently unsigned, so Windows may display a download or launch warning.
+See [installation and updates](INSTALLATION.md) for setup, file locations and checksum
+verification. The current stable release is [7.5.1](release-notes/7.5.1.md).
 
-## Features
+## Features and source availability
 
-- Preview supported public videos, images and collections.
-- Download individual items or an entire collection.
-- Track download progress and cancel transfers.
-- Recover interrupted downloads and resume where the source supports it.
-- Generate fallback previews for Snapchat videos with missing thumbnails.
-- Check Facebook video audio and try available alternatives to avoid silent downloads.
-- Check for app updates from within Pullio.
+- Preview available media and save individual items or collections.
+- View download progress and stop an active transfer.
+- Retry interrupted connections and resume direct downloads when the source allows it.
+- Generate bounded local fallback previews for Snapchat videos with missing posters.
+- Check Facebook audio/video tracks and try available alternatives before saving a silent
+  file as a success.
+- Check for app updates, with confirmation before downloading and starting the installer.
 
-Supported sources include Instagram, Facebook, X/Twitter, public Snapchat Stories and YouTube. Availability varies by source, content and network conditions.
+The Windows app has extraction paths for YouTube, Instagram, Facebook, X/Twitter and
+public Snapchat Stories. Availability depends on the public content, source restrictions,
+network and upstream changes; this list is not a guarantee that every link will work. A
+missing preview does not prevent trying a permitted download. Track checks cannot restore
+audio that the source does not provide.
 
-## How to use
+Media resolution and downloads run on your computer, without the Pullio server API or
+server-side progress storage. Recovery data stays locally; see
+[privacy and local storage](PRIVACY.md).
 
-1. Copy a supported public media link.
-2. Paste it into Pullio and select **Pull**.
-3. Review the available media.
-4. Select **Download** or **Download all**.
+## Help and feedback
 
-Files are saved to the destination shown in the app. Download recovery data stays on your computer.
+Read [support and troubleshooting](SUPPORT.md), try the
+[tester checklist](TESTER-CHECKLIST.md), or
+[report a problem](https://github.com/arham-rumi/pullio-windows-releases/issues/new/choose).
+GitHub sign-in is required to submit an issue. Do not include cookies, passwords, tokens,
+signed media URLs or personal file paths.
 
-## Updates
+## About this repository
 
-Select **Check updates** in the app to look for a newer release. Pullio asks before downloading and launching an update installer; updates are not installed silently.
+This public repository hosts download information, release notes, checksums and support
+forms. Application development is maintained separately. GitHub's automatic **Source code
+(zip/tar.gz)** downloads contain this repository's public documents, not the Windows
+installer or the application's development checkout.
 
-## Sources and license notices
+Each release includes the installer and its matching
+**Pullio-<version>-sources-and-notices.zip**. The companion ZIP contains third-party
+source materials and license notices; it is not needed to run the app. See
+[credits and third-party materials](CREDITS.md).
 
-Each release includes a matching **Pullio-<version>-sources-and-notices.zip** containing third-party source materials and license notices.
+For 7.5.1, [view the checksums](checksums/Pullio-7.5.1-SHA256SUMS.txt) or
+[download the checksum file](https://github.com/arham-rumi/pullio-windows-releases/releases/download/v7.5.1/Pullio-7.5.1-SHA256SUMS.txt).
 
-This ZIP is not required to install or run Pullio.
-
----
-
-Please respect creators’ rights and each platform’s terms. Download only media you own or have permission to save.
+Developed by [Arham Rumi](https://arhamrumi.com/). Please respect creators' rights and
+each platform's terms.

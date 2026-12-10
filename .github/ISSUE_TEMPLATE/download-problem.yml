@@ -1,0 +1,100 @@
+name: Download, preview or audio problem
+description:
+  Report public-link resolution, collections, previews, audio, saving or recovery
+  problems.
+title: "[Download/preview]: "
+body:
+  - type: markdown
+    attributes:
+      value:
+        Reports are public. Written details are enough. Do not paste cookies, passwords,
+        tokens, signed CDN URLs, private links or personal file paths. A permitted public
+        source-post link is optional. See
+        [support](https://github.com/arham-rumi/pullio-windows-releases/blob/master/SUPPORT.md)
+        and
+        [privacy](https://github.com/arham-rumi/pullio-windows-releases/blob/master/PRIVACY.md).
+  - type: input
+    id: app-version
+    attributes:
+      label: Pullio version
+      description:
+        Use the version displayed in Pullio, or the installer filename if setup failed.
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      description: For example Windows 10 or Windows 11; omit device serial numbers.
+    validations:
+      required: false
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source
+      description: Choose the source involved.
+      options:
+        - YouTube
+        - Instagram
+        - Facebook
+        - X/Twitter
+        - Public Snapchat Story
+        - Other / not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where did it fail?
+      description: Choose the closest operation.
+      options:
+        - Pull / resolve
+        - Preview / collection order
+        - Download one item
+        - Download all
+        - Audio or playback
+        - Network interruption / recovery
+        - Stop / cancellation
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and expected result
+      description: Describe the steps and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: actual-result
+    attributes:
+      label: Actual result and visible message
+      description:
+        Include only the relevant visible message; remove private paths, credentials and
+        signed URLs.
+    validations:
+      required: true
+  - type: input
+    id: public-link
+    attributes:
+      label: Optional public source-post link
+      description:
+        Only a public post you own or have permission to download. Do not paste signed
+        media/CDN URLs or private links.
+    validations:
+      required: false
+  - type: dropdown
+    id: recovery
+    attributes:
+      label: What happened on retry?
+      description: Retrying is optional; use Not tried if you have not checked.
+      options:
+        - Not tried
+        - Retry worked
+        - App restart worked
+        - Transfer resumed
+        - Transfer restarted from zero
+        - Problem remains
+        - Other / not sure
+    validations:
+      required: false

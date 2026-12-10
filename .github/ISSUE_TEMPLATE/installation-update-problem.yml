@@ -1,0 +1,78 @@
+name: Installation or update problem
+description: Report setup, launching, uninstalling or the in-app update flow.
+title: "[Install/update]: "
+body:
+  - type: markdown
+    attributes:
+      value:
+        Reports are public. Written details are enough. Do not paste cookies, passwords,
+        tokens, signed CDN URLs, private links or personal file paths. A permitted public
+        source-post link is optional. See
+        [support](https://github.com/arham-rumi/pullio-windows-releases/blob/master/SUPPORT.md)
+        and
+        [privacy](https://github.com/arham-rumi/pullio-windows-releases/blob/master/PRIVACY.md).
+  - type: input
+    id: app-version
+    attributes:
+      label: Pullio version
+      description:
+        Use the version displayed in Pullio, or the installer filename if setup failed.
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      description: For example Windows 10 or Windows 11; omit device serial numbers.
+    validations:
+      required: false
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where did it fail?
+      description: Choose the closest step.
+      options:
+        - Downloading the installer
+        - Running setup
+        - Launching Pullio
+        - Check updates
+        - Downloading or verifying an update
+        - Starting the update installer
+        - Uninstalling
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: installer-name
+    attributes:
+      label: Installer filename or release tag
+      description:
+        For example Pullio-Setup-7.5.1.exe or v7.5.1. Do not include a personal folder
+        path.
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and expected result
+      description: Describe the steps and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: actual-result
+    attributes:
+      label: Actual result and visible message
+      description:
+        Include the relevant message only; remove account details, personal paths and
+        credentials.
+    validations:
+      required: true
+  - type: input
+    id: previous-version
+    attributes:
+      label: Previous version, if updating
+      description:
+        Optional. Say whether saved files remained accessible without sharing personal
+        file paths.
+    validations:
+      required: false

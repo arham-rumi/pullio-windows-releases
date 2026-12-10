@@ -1,0 +1,15 @@
+# Keep installers, runtime environments and private/local data out of Git.
+*.exe
+*.zip
+*.aab
+*.apk
+*.jks
+*.keystore
+.env
+.env.*
+credentials.json
+cookies*.txt
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
