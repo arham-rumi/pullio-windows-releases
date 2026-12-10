@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="icon.png" alt="Pullio logo" width="112" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/pullio-wordmark-dark.svg" />
+    <img src="assets/brand/pullio-wordmark-light.svg" alt="Pullio" width="320" />
+  </picture>
 </p>
 
 <h1 align="center">Pullio for Windows</h1>
