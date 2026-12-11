@@ -1,0 +1,2 @@
+136a030ce7ada0d9732082ca1099ef81abf1e8ddea7984cdcc72911232fdbcfd  Pullio-Setup-7.5.2.exe
+6206203fe22e992280951446a20f3d78c2a69cc501b97331e171d49c24cf2c03  Pullio-7.5.2-sources-and-notices.zip

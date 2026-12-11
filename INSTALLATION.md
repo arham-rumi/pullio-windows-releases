@@ -14,8 +14,8 @@ Pullio account setup.
 
 1. Open the
    [latest stable release](https://github.com/arham-rumi/pullio-windows-releases/releases/latest).
-2. Under Assets, download **Pullio-Setup-<version>.exe**. For 7.5.1 this is
-   **Pullio-Setup-7.5.1.exe**.
+2. Under Assets, download **Pullio-Setup-<version>.exe**. For 7.5.2 this is
+   **Pullio-Setup-7.5.2.exe**.
 3. Verify the checksum as described below, then run the installer if you trust the file
    and publisher.
 4. Follow the installer wizard and launch Pullio from the Start menu. A desktop shortcut
@@ -29,14 +29,14 @@ The **sources-and-notices ZIP** is the matching third-party material, not a port
 GitHub's automatic **Source code** archives are the public documentation checkout. Neither
 is the setup EXE.
 
-## Verify the 7.5.1 installer
+## Verify the 7.5.2 installer
 
 Download
-[Pullio-7.5.1-SHA256SUMS.txt](https://github.com/arham-rumi/pullio-windows-releases/releases/download/v7.5.1/Pullio-7.5.1-SHA256SUMS.txt)
+[Pullio-7.5.2-SHA256SUMS.txt](https://github.com/arham-rumi/pullio-windows-releases/releases/download/v7.5.2/Pullio-7.5.2-SHA256SUMS.txt)
 from the same release. In PowerShell, adjust this path if you saved the EXE elsewhere:
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Pullio-Setup-7.5.1.exe" -Algorithm SHA256
+Get-FileHash "$env:USERPROFILE\Downloads\Pullio-Setup-7.5.2.exe" -Algorithm SHA256
 ```
 
 Compare the displayed SHA-256 with the line for that exact filename in the checksum file.

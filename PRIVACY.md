@@ -1,6 +1,6 @@
 # Privacy and local storage
 
-Updated December 10, 2026. This describes **Pullio for Windows 7.5.1**, not the Android
+Updated December 11, 2026. This describes **Pullio for Windows 7.5.1 and 7.5.2**, not the Android
 app, website or Telegram bot.
 
 ## Where requests go

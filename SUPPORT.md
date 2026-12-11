@@ -1,7 +1,7 @@
 # Help and feedback
 
 Start with [installation and updates](INSTALLATION.md) and the
-[7.5.1 release notes](release-notes/7.5.1.md). For a short practical check, use the
+[7.5.2 release notes](release-notes/7.5.2.md). For a short practical check, use the
 [tester checklist](TESTER-CHECKLIST.md).
 
 ## Troubleshooting
@@ -9,7 +9,7 @@ Start with [installation and updates](INSTALLATION.md) and the
 - **Wrong download:** use the setup EXE in the release's Assets. The companion ZIP and
   automatic Source code archives are not installers.
 - **Unsigned installer warning:** verify the filename and
-  [checksum](checksums/Pullio-7.5.1-SHA256SUMS.txt) before deciding whether to run the
+  [checksum](checksums/Pullio-7.5.2-SHA256SUMS.txt) before deciding whether to run the
   file.
 - **Link cannot be resolved:** check that it is a supported public media link and remains
   available at the source. Private, removed, login-gated, region-restricted or changed
