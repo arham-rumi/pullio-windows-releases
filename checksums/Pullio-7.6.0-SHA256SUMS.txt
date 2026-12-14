@@ -1,0 +1,2 @@
+dfe744fd7ffbac822dc4e919cba811851a8ea349beb27b3b807000f3207eba60  Pullio-Setup-7.6.0.exe
+e243e8ed3f0c1e99397b02b57ff35d54e4c26f1a70b3b0923ad65cce5b781e26  Pullio-7.6.0-sources-and-notices.zip

@@ -18,9 +18,11 @@ passed them.
 
 - [ ] Paste a permitted public link and select **Pull**; record whether media appears or a
       clear error is shown.
-- [ ] Try the source types you actually use: YouTube, Instagram, Facebook, X/Twitter or
+- [ ] Try the source types you actually use: YouTube, Instagram, Facebook, X/Twitter, Pinterest video Pins or
       public Snapchat Stories. Record which types and individual examples were checked; do
       not assume the rest passed.
+- [ ] For Pinterest, try a permitted full Pin URL and its pin.it share link; boards,
+      profiles, image Pins and HLS-only videos are outside this video feature.
 - [ ] For a collection, check item count/order and try an individual save plus **Download
       all**.
 - [ ] For Snapchat videos, check supplied posters and available fallback previews. Record

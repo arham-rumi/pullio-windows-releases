@@ -1,6 +1,6 @@
 # Privacy and local storage
 
-Updated December 11, 2026. This describes **Pullio for Windows 7.5.1 and 7.5.2**, not the Android
+Updated December 14, 2026. This describes **Pullio for Windows 7.5.1, 7.5.2 and 7.6.0**, not the Android
 app, website or Telegram bot.
 
 ## Where requests go
@@ -18,6 +18,9 @@ page URL to **Snapinta (`snapinta.app`)** or **IGSaver (`igsaver.io`)**; X/Twitt
 attachment checks contact **FxTwitter (`api.fxtwitter.com`)** or **VxTwitter
 (`api.vxtwitter.com`)** using the post identifier. This is external processing of the
 link/post request. A provider may be unavailable or change its behavior.
+
+Pinterest video Pin and pin.it lookups use Pinterest and its native media CDN.
+That flow does not use the optional `PULLIO_COOKIES_FILE` input.
 
 **Check updates** contacts GitHub for the latest stable release. After confirmation,
 installer downloads use GitHub's release storage. Website, Telegram and optional support
